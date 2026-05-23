@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a1020" />
+  <title>Lane Runner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container"></div>
+
+  <div id="hud">
+    <div id="score">SCORE: 0</div>
+    <div id="coins">COINS: 0</div>
+  </div>
+
+  <div id="start-screen" class="overlay">
+    <h1>LANE RUNNER</h1>
+    <p>An endless runner prototype</p>
+    <ul class="controls">
+      <li><span class="key">&larr; &rarr;</span> or <span class="key">A / D</span> &mdash; switch lanes</li>
+      <li><span class="key">&uarr;</span> / <span class="key">W</span> / <span class="key">Space</span> &mdash; jump</li>
+      <li><span class="key">&darr;</span> / <span class="key">S</span> &mdash; slide</li>
+      <li><span class="key">Swipe</span> on mobile</li>
+    </ul>
+    <button id="start-btn">START</button>
+  </div>
+
+  <div id="gameover-screen" class="overlay hidden">
+    <h1>GAME OVER</h1>
+    <div class="final-stats">
+      <div>Score: <span id="final-score">0</span></div>
+      <div>Coins: <span id="final-coins">0</span></div>
+      <div>Distance: <span id="final-distance">0</span> m</div>
+    </div>
+    <button id="restart-btn">PLAY AGAIN</button>
+  </div>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
